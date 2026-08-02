@@ -137,7 +137,7 @@ resource "aws_acm_certificate" "main" {
 
 3. DDoS protection
 
-# infra/modules/shield/main.tf
+infra/modules/shield/main.tf
 resource "aws_shield_protection" "alb" {
   name         = "${var.app_name}-${var.environment}-alb"
   resource_arn = var.alb_arn
