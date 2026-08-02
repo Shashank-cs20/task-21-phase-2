@@ -1,6 +1,6 @@
 1. WAF
 
-# infra/modules/waf/main.tf
+infra/modules/waf/main.tf
 resource "aws_wafv2_web_acl" "main" {
   name  = "${var.app_name}-${var.environment}-waf"
   scope = "REGIONAL"
@@ -98,7 +98,7 @@ resource "aws_cloudwatch_log_group" "waf" {
 
 2. TLS hardening
 
- infra/modules/networking/tls.tf
+infra/modules/networking/tls.tf
 resource "aws_lb_listener" "https" {
   load_balancer_arn = aws_lb.main.arn
   port              = 443
